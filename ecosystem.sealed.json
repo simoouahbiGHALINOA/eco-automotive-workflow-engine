@@ -1,0 +1,8 @@
+{
+  "algorithm": "aes-256-gcm",
+  "repository": "eco-automotive-workflow-engine",
+  "iv": "DTwcAADfns2A3uBV",
+  "authTag": "M-DbyLmVs2cILYYoiG-SQQ",
+  "ciphertext": "OpQ_HSObAobp5-CAZZqKJPpYZVnJl4o8OiqtKCln5p5ALZVQXGDAa346bI3v73SIr_mpT9d27g-TmngByMhDFttqqH0yZQ_Mc1MoOnnQGlHsdi3HmuAC3WK3mK12X3XA-nALjPaRvheSvNrz99udzB7Toyvg1GE_KyRT1LWRsnMjWRcK-SIlQNNfe-VDst8DxXgPrHjhjg14__FEZIzlbccPt4jfKGooeVlJp05WHS4_XEPVLP1ucGA9yd1hMdiK0vL3fZiTyPUtxh3WOIEaBYqDzCxkQfH2SNJXjuSHTD7WGk5ZoFwYyoqRh7-7bUTYvXv4svawPzBs1A92rPH-Omdy8XSDI3s98yeSLKkoPBFkEnO_nS8gG7FT-cEooiyZmIy6T0JmA0-vox_G3Ef9GRiamAr-tn_fVdFZgvGNlaImgUj-gjBEYo5dRo5njJqk1ujUsk0UP8Qo16u5zjC9p97TDdZa6L0ncyAlCLyC7R_FpRpzCKsKVoiu7dfnYPACtrum_QttnGnP_ze8GoL7qTNiEHyN5QGoVtJ87sI9BtYGUaRINbEtzZDAoiejPa6ZO5GqGMImxNRrFDn5Gi2v_W0b4dBstR39pHwlFpLaubsrKBXxEScvi_s7veXlctZDHF3rL8oP4_V6L5E74oe5KYZZqbcOne-XPyyc0cYWO-chmIrSXnMENa9XPOg6cuxggrugrklDIuXBl_k9wI_g2-Qp-AuA8W-dKbdKFRjsvNs6woePQdlsvwz9RlctG32t3P_MSCXE9Ql-hFLV9obnpg",
+  "encryptedAt": "2026-12-11T05:20:22.469Z"
+}
